@@ -1,0 +1,58 @@
+/* Header main container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 30px;
+  background-color: #1976d2;
+  color: #fff;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 15px;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Cart Button */
+.cart-btn {
+  position: relative;
+  background-color: #fff;
+  color: #1976d2;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+
+  align-items: center;
+  gap: 6px;
+
+}
+
+/* Cart Count Badge */
+.cart-count {
+  background-color: #e53935;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 7px;
+  border-radius: 50%;
+  font-weight: bold;
+}
